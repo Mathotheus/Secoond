@@ -66,3 +66,14 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Ignore Visual Studio temporary files
+.vs/
+
+# Ignore compiled files
+[Bb]in/
+[Oo]bj/
+
+# Ignore Visual Studio user settings
+*.user
+*.suo

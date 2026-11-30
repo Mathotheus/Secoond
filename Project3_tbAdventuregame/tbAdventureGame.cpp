@@ -3,7 +3,8 @@
 //Text-Based Adeventure Game 05: Data Types and Input in C++
 using namespace std;
 
-
+int video5();
+int video6();
 
 int main()
 {
@@ -40,5 +41,9 @@ int main()
 	cin >> playerType;
 	cout << "New player type: " << playerType << endl;
 
+	video5();
+	video6();
+
+	return 0;
 
 }

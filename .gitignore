@@ -101,3 +101,17 @@ TestResults/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Visual Studio generated files
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.tlog
+*.idb
+*.obj
+*.pch
+*.pdb
+
+

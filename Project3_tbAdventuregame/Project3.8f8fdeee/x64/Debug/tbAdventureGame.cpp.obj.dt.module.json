@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Project3.8f8fdeee\\x64\\Debug\\tbAdventureGame.obj",
+            "outputs": [
+                "Project3.8f8fdeee\\x64\\Debug\\tbAdventureGame.cpp.obj.dt.module.json",
+                "Project3.8f8fdeee\\x64\\Debug\\tbAdventureGame.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
